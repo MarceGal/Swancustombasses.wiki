@@ -1,0 +1,1 @@
+Wordpress Custom Theme basado en Salient 10.5.3. http://themenectar.com/docs/salient/
